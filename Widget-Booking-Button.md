@@ -18,7 +18,7 @@ https://booking-widget.narnoo.com/booking-button-widget.min.js **(production)**
 
 ```javascript
 <script>
-    function (w, d, s, o, f, js, fjs) {
+    (function (w, d, s, o, f, js, fjs) {
         w['narnarnoo-booking-button-widget'] = o;
         w[o] = w[o] || function () {
             (w[o].q = w[o].q || []).push(arguments)
