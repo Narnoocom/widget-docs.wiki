@@ -243,3 +243,24 @@ narnoo('init', {
     fill: "default"
 });
 ```
+
+**Custom Button**
+
+|             |                                                                                                                                 |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| Description | <small>You can assign the cart button to a custom button that you create.</small> |
+| Attribute   | `element`                                                                                                                      |
+| Type        | `string`                                                               |
+
+|             |                                                                                                                                 |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| Description | <small>Assigns the button to the cart.</small> |
+| Attribute   | `customCartButton`                                                                                                                      |
+| Type | `boolean` or `undefined` - `default` = `false` |
+
+```javascript
+narnoo('init', {
+    element: "myCustomCartButton",
+    customCartButton: true
+    });
+```
